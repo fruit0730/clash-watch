@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_admin_description">保持 VPN 常驻：激活后系统保护本应用不被强行停止或内存回收，配合始终开启 VPN 实现低功耗保活。不会执行任何设备管理操作。</string>
+</resources>
